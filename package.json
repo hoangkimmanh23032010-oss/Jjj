@@ -1,0 +1,13 @@
+{
+  "name": "tai-xiu-hoang-gia-online",
+  "version": "1.0.0",
+  "description": "Tai Xiu Hoang Gia multiplayer online server (real accounts & real bets only)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
